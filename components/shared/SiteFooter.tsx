@@ -10,7 +10,7 @@ import { EMAIL_LABEL, LEGAL, LEGAL_DISCLAIMER, TRADING_AS } from '@/lib/legal';
 const LEGAL_LINKS = [
   { href: '/privacy', label: 'Privacy Policy' },
   { href: '/terms', label: 'Terms & Conditions' },
-  { href: '/refund', label: 'Refund Policy' },
+  { href: '/refund', label: 'Refund & Guarantee Policy' },
 ] as const;
 
 export function SiteFooter({ folded = false }: { folded?: boolean }) {

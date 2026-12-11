@@ -181,6 +181,22 @@
   color: var(--brand-deep);
   margin: 0 0 14px;
 }
+/* Sub-heads inside a clause: the refund policy's "Guarantee 01" blocks and
+   their "Eligibility Conditions". Display face like the h2, one step down;
+   h4 is the plain label under it. */
+.sm-policy .legal-section h3 {
+  font-family: var(--fh); font-weight: var(--fh-weight, 400);
+  font-size: clamp(18px, 1.9vw, 22px);
+  line-height: 1.2; letter-spacing: -.005em;
+  color: var(--ink);
+  margin: 28px 0 10px;
+}
+.sm-policy .legal-section h4 {
+  font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--brand-deep);
+  margin: 22px 0 10px;
+}
+.sm-policy .legal-section h2 + h3 { margin-top: 6px; }
 .sm-policy .legal-section p {
   font-size: 15.5px; line-height: 1.75; color: var(--ink-soft);
   margin: 0 0 1em;

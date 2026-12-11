@@ -110,7 +110,7 @@ const CLAUSES: Clause[] = [
           ))}
         </ul>
         <p>
-          {GUARANTEE_FOOTNOTE} The conditions that apply are set out on the Refund Policy page,
+          {GUARANTEE_FOOTNOTE} The conditions that apply are set out on the Refund &amp; Guarantee Policy page,
           which forms part of these terms.
         </p>
       </>

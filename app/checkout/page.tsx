@@ -363,7 +363,7 @@ export default function CheckoutPage() {
                 Your personal data is used to process this payment, to arrange your booking, and
                 for the purposes described in our <Link href="/privacy">privacy policy</Link>. See
                 our{' '}
-                <Link href="/refund">refund policy</Link>.
+                <Link href="/refund">refund &amp; guarantee policy</Link>.
               </p>
 
               <div className="pay-methods">
