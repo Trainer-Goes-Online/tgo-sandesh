@@ -34,6 +34,7 @@ export type StandardEvent =
   | 'ViewContent'
   | 'AddToCart'
   | 'InitiateCheckout'
+  | 'Lead'
   | 'Purchase'
   | 'Schedule';
 

@@ -52,7 +52,7 @@ All in `public/`, every path through `asset()`; bump `ASSET_V` in `app/_landing/
 2. Domain: apex as Vercel's primary, then `curl -sS -o /dev/null -D - https://<domain> | grep -iE '^HTTP/|^location:'`; `NEXT_PUBLIC_SITE_URL` = the host returning 200, no trailing slash.
 3. Fill `.env.local` and Vercel env.
 4. Razorpay → Settings → Webhooks: register `https://<domain>/api/razorpay/webhook` for `payment.captured`; its secret is `RAZORPAY_WEBHOOK_SECRET` (not the API keys). The webhook only acts on `notes.kind = 'sandesh_restart'` and returns 200 for anything else.
-5. Meta: test purchase with `META_CAPI_TEST_EVENT_CODE`, check `Purchase` and (after a test booking) `Schedule` in Test Events, then **delete the test code**. Set `Purchase` and `Schedule` as AEM priority events.
+5. Meta: test purchase with `META_CAPI_TEST_EVENT_CODE`, check `Purchase`, `Lead` (submit the landing page visitor form) and (after a test booking) `Schedule` in Test Events, then **delete the test code**. Set `Purchase` and `Schedule` as AEM priority events.
 6. Pabbly: POST a sample with `is_test: true`, map every column, then one with `is_test: false`.
 7. GA4 + Clarity ids into env (Clarity script id is `ms-clarity`).
 8. One real ₹97 payment end to end: checkout → Razorpay → `/book-a-call` → Cal → `/thank-you`.
