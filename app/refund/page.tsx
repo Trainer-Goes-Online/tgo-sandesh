@@ -328,7 +328,7 @@ const CLAUSES: Clause[] = [
         <p>
           <b>The Last Restart™ by Sandesh Soans</b>
           <br />
-          Built Around Your Job. Coached By A Natural Pro. Made Permanent.
+          Built Around Your Job. Coached 1-on-1 By Sandesh. Made Permanent.
         </p>
       </>
     ),

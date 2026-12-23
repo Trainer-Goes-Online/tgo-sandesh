@@ -43,9 +43,9 @@ export function Expert() {
         <SectionMasthead
           title={
             <>
-              He Built A Pro-Level Physique <br className="sdp-br-desk" />
-              Without A Coach. <br className="sdp-br-desk" />
-              <em>Now He Teaches Men How To Build Theirs For Life</em>
+              He Did It The Natural Way. <br className="sdp-br-desk" />
+              No Steroids. No Crash Diets. <br className="sdp-br-desk" />
+              <em>Now He Helps Busy Men Get Fit Without Either</em>
             </>
           }
           delay=".06s"
@@ -70,8 +70,9 @@ export function Expert() {
 
         <div className="sdp-coach-body" data-sdp-reveal>
           <p className="lede">
-            Having transformed his own physique and earned 4 Natural Bodybuilding Pro Cards through a completely
-            self-coached journey, Sandesh understands what it takes to build an exceptional physique naturally.
+            Sandesh earned 4 Natural Bodybuilding Pro Cards without steroids, shortcuts or a coach. That&apos;s
+            exactly why he&apos;ll never put you on extreme diets or punishing routines: he knows what actually works
+            naturally, and what a busy man can realistically keep doing.
           </p>
           <p>
             But after 10+ years of coaching, he recognised a fundamental problem: most fitness programmes teach

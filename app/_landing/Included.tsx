@@ -18,7 +18,7 @@ import { SectionMasthead } from './SectionMasthead';
  */
 const ITEMS: { title: string; desc: string; icon: ReactNode }[] = [
   {
-    title: 'PERSONAL 1-ON-1 COACHING WITH A NATURAL PRO',
+    title: 'PERSONAL 1-ON-1 COACHING WITH SANDESH',
     desc: 'Work directly with Sandesh throughout your transformation, with every decision tailored to your physique, progress and lifestyle.',
     icon: <AwardIcon />,
   },

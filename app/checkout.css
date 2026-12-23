@@ -594,6 +594,35 @@
 .sm-pay .inc-list b { display: block; font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--ink); }
 .sm-pay .inc-list li > span:last-child > span { display: block; margin-top: 3px; font-size: 13px; line-height: 1.55; color: var(--ink-soft); }
 
+/* ── CLIENT STORY (phones only) ───────────────────────────────────── */
+.sm-pay .who-story {
+  margin: 0; overflow: hidden;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-card);
+}
+.sm-pay .who-story img { display: block; width: 100%; height: auto; max-width: none; background: #111; }
+.sm-pay .who-story figcaption { padding: 12px 14px 14px; }
+.sm-pay .who-story-eyebrow {
+  display: block; font-family: var(--fb); font-size: 10.5px; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--brand-text);
+}
+.sm-pay .who-story-name {
+  display: flex; align-items: center; gap: 6px; margin-top: 2px;
+  font-family: var(--fh); font-weight: var(--fh-weight); font-size: 24px; line-height: 1.15; color: var(--brand-deep);
+}
+.sm-pay .who-story-tick { flex: 0 0 18px; width: 18px; height: 18px; }
+.sm-pay .who-story-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; padding: 0; }
+.sm-pay .who-story-chips li {
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--brand-fill); border: 1px solid var(--brand-ring);
+  font-size: 12px; font-weight: 700; color: var(--ink);
+}
+.sm-pay .who-story-chips strong { font-weight: 900; }
+.sm-pay .who-story b { display: block; margin-top: 4px; font-size: 15px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.sm-pay .who-story-q { display: block; margin-top: 6px; font-size: 13px; line-height: 1.55; color: var(--ink-soft); }
+.sm-pay .who-story-by { display: block; margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--muted); }
+@media (min-width: 1000px) { .sm-pay .who-story { display: none; } }
+
 /* desktop-only add-on line and total under the panel */
 .sm-pay .who-desk { display: none; }
 .sm-pay .who-desk .sum-addon { margin-top: 0; }

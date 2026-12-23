@@ -462,7 +462,7 @@ function WhoPanel() {
         <div className="who-body">
           <span className="who-eyebrow">Your strategy call is with</span>
           <h1 className="who-name">Sandesh Soans</h1>
-          <p className="who-role">4-Time Natural Bodybuilding Pro · 10+ years</p>
+          <p className="who-role">Coach to 1,000+ working men · 10+ years</p>
           <p className="who-cred">
             <strong>1,000+</strong> success stories. His method helps working men{' '}
             <strong>lose 10–25 kg</strong> and build a physique they can{' '}
@@ -472,6 +472,41 @@ function WhoPanel() {
       </header>
 
       <Included />
+
+      {/* Phones only (client, 23 Dec 2026): proof before the form. */}
+      <figure className="who-story">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={asset('/sandesh/client-michael-ajay.webp')}
+          alt="Michael Ajay before and after 2 months of coaching with Sandesh"
+          width={630}
+          height={400}
+          loading="lazy"
+        />
+        <figcaption>
+          <span className="who-story-eyebrow">Celebrity client</span>
+          <span className="who-story-name">
+            Michael Ajay
+            <svg className="who-story-tick" viewBox="0 0 24 24" aria-label="Verified on Instagram" role="img">
+              <circle cx="12" cy="12" r="11" fill="#3897f0" />
+              <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </span>
+          <ul className="who-story-chips">
+            <li>
+              <strong>312K</strong> Instagram followers
+            </li>
+            <li>Bigg Boss</li>
+            <li>MTV Roadies</li>
+          </ul>
+          <b>7 kg down in 2 months, while balancing life as a celebrity</b>
+          <span className="who-story-q">
+            “After his Bigg Boss stint he found himself out of shape. He was spot-on with every plan, and in just 2
+            months we shed 7 kilos.”
+          </span>
+          <span className="who-story-by">Sandesh, on coaching Michael</span>
+        </figcaption>
+      </figure>
 
       <div className="who-desk">
         <div className="sum-total">

@@ -1,7 +1,7 @@
 import { asset } from './asset-version';
 import { CalendarIcon, DumbbellIcon, LockIcon, ShieldTickIcon } from './icons';
 
-const CUTOUT: { src: string; w: number; h: number } | null = { src: '/sandesh/hero-cutout.webp', w: 900, h: 835 };
+const CUTOUT: { src: string; w: number; h: number } | null = { src: '/sandesh/hero-casual.webp', w: 900, h: 1324 };
 
 const PHASES = [
   { name: 'Map Phase™', lines: ['Build around', 'your real week'], Icon: CalendarIcon },
