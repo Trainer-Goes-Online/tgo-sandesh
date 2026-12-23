@@ -1,11 +1,11 @@
 import { StarIcon } from './icons';
 
-/** BEAT 0b · the hero's stat row. */
-const CREDS = [
-  { num: '1000+', lbl: 'Success Stories' },
-  { num: '10+ Years', lbl: 'Coaching Experience' },
-  { num: '5.0', star: true, lbl: 'Client Rating' },
-] as const;
+/** BEAT 0b · the hero's proof strip (Sandesh's copy, 23 Dec 2026). */
+const CREDS: readonly { num: string; lbl: string; star?: true }[] = [
+  { num: '1000+', lbl: 'Working Professionals' },
+  { num: '15 Kg', lbl: 'Average Lost' },
+  { num: '1 Year+', lbl: 'Still Fit After' },
+];
 
 export function TrustRow() {
   return (
@@ -14,7 +14,7 @@ export function TrustRow() {
         <div className="sdp-cred-card" key={c.lbl}>
           <div className="sdp-cred-num">
             {c.num}
-            {'star' in c && (
+            {c.star && (
               <span className="sdp-cred-star" role="img" aria-label="star">
                 <StarIcon size={30} />
               </span>

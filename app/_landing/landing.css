@@ -332,6 +332,11 @@
   letter-spacing: .1em; color: var(--ink);
 }
 .sdp-h1-sub .sdp-slab { font-weight: 800; font-style: italic; letter-spacing: .04em; padding: 0 .4em; }
+.sdp-h1-after { display: block; margin-top: 14px; font-size: clamp(26px, 3.4vw, 44px); line-height: 1.05; }
+.sdp-root .sdp-hero-tagline {
+  max-width: 720px; margin: -14px auto 8px; text-align: center; text-wrap: pretty;
+  font-family: var(--fb); font-size: 18px; font-weight: 500; line-height: 1.55; color: var(--ink);
+}
 
 /* The Last Restart™ card: lime diagonal + cutout left, the 4 phases right.
    The cutout rises above the card's top edge, so the card never clips. */
@@ -452,6 +457,8 @@
   .sdp-h1-pre { font-size: 19px; margin-bottom: 8px; }
   .sdp-h1-main { font-size: clamp(31px, 10.8vw, 45px); }
   .sdp-h1-sub { margin-top: 14px; font-size: 14.5px; letter-spacing: .05em; }
+  .sdp-h1-after { margin-top: 10px; font-size: clamp(22px, 7vw, 30px); }
+  .sdp-root .sdp-hero-tagline { margin-top: -10px; font-size: 15.5px; }
   .sdp-root .sdp-h1 { margin-bottom: 26px; }
 
   .sdp-hero-cta { margin-top: 28px; }

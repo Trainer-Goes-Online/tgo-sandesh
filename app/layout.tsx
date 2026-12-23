@@ -30,7 +30,7 @@ const textFont = Manrope({
 export const metadata: Metadata = {
   title: 'The Last Restart™ | The 1-on-1 Permanent Physique Strategy Call with Sandesh Soans',
   description:
-    'Coach To 1,000+ Working Men Reveals His Permanent Fat-Loss Method To Help Men In Their 30s & 40s Lose 10–25 Kgs Without Crash Diets Or 2-Hour Gym Sessions',
+    'Lose Up To 10–25 Kgs in 90 Days. Then Never Restart Again! The Permanent Physique Method for working men who travel, work late, eat out, and never have a fixed schedule.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
