@@ -18,7 +18,7 @@ export function Hero() {
 
         <h1 className="sdp-h1" data-sdp-reveal style={d('.06s')}>
           <span className="sdp-h1-main">
-            Lose Up To <span className="sdp-slab">10–25 Kgs</span> in 90 Days.
+            Lose Up To <span className="sdp-slab">10–15 Kgs</span> in 90 Days.
           </span>{' '}
           <span className="sdp-h1-after">Then Never Restart Again!</span>
         </h1>
